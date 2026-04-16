@@ -1,0 +1,11 @@
+[project]
+name = "mexico-trade-per-state-africa"
+version = "0"
+description = "Mexican state trade with African countries — Data México OLAP cube economy_foreign_trade_ent"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas",
+    "requests",
+    "openpyxl",
+]

@@ -1,0 +1,305 @@
+State,Year,Flow,African Partners Count
+Aguascalientes,2020,Exports,23
+Aguascalientes,2020,Imports,14
+Aguascalientes,2021,Exports,27
+Aguascalientes,2021,Imports,14
+Aguascalientes,2022,Exports,28
+Aguascalientes,2022,Imports,17
+Aguascalientes,2023,Exports,16
+Aguascalientes,2023,Imports,13
+Aguascalientes,2024,Exports,7
+Aguascalientes,2024,Imports,10
+Baja California,2020,Exports,27
+Baja California,2020,Imports,47
+Baja California,2021,Exports,29
+Baja California,2021,Imports,51
+Baja California,2022,Exports,27
+Baja California,2022,Imports,48
+Baja California,2023,Exports,22
+Baja California,2023,Imports,45
+Baja California,2024,Exports,23
+Baja California,2024,Imports,46
+Baja California Sur,2020,Exports,2
+Baja California Sur,2020,Imports,21
+Baja California Sur,2021,Exports,3
+Baja California Sur,2021,Imports,21
+Baja California Sur,2022,Exports,4
+Baja California Sur,2022,Imports,16
+Baja California Sur,2023,Exports,1
+Baja California Sur,2023,Imports,17
+Baja California Sur,2024,Exports,3
+Baja California Sur,2024,Imports,18
+Campeche,2020,Exports,3
+Campeche,2020,Imports,11
+Campeche,2021,Exports,1
+Campeche,2021,Imports,8
+Campeche,2022,Exports,2
+Campeche,2022,Imports,7
+Campeche,2023,Exports,5
+Campeche,2023,Imports,5
+Campeche,2024,Exports,1
+Campeche,2024,Imports,8
+Chiapas,2020,Imports,10
+Chiapas,2021,Imports,7
+Chiapas,2022,Imports,1
+Chiapas,2023,Exports,1
+Chiapas,2023,Imports,12
+Chiapas,2024,Imports,4
+Chihuahua,2020,Exports,10
+Chihuahua,2020,Imports,49
+Chihuahua,2021,Exports,11
+Chihuahua,2021,Imports,43
+Chihuahua,2022,Exports,11
+Chihuahua,2022,Imports,48
+Chihuahua,2023,Exports,13
+Chihuahua,2023,Imports,46
+Chihuahua,2024,Exports,11
+Chihuahua,2024,Imports,50
+Ciudad de México,2020,Exports,44
+Ciudad de México,2020,Imports,55
+Ciudad de México,2021,Exports,45
+Ciudad de México,2021,Imports,58
+Ciudad de México,2022,Exports,43
+Ciudad de México,2022,Imports,56
+Ciudad de México,2023,Exports,47
+Ciudad de México,2023,Imports,56
+Ciudad de México,2024,Exports,47
+Ciudad de México,2024,Imports,57
+Coahuila de Zaragoza,2020,Exports,14
+Coahuila de Zaragoza,2020,Imports,29
+Coahuila de Zaragoza,2021,Exports,10
+Coahuila de Zaragoza,2021,Imports,33
+Coahuila de Zaragoza,2022,Exports,15
+Coahuila de Zaragoza,2022,Imports,36
+Coahuila de Zaragoza,2023,Exports,9
+Coahuila de Zaragoza,2023,Imports,32
+Coahuila de Zaragoza,2024,Exports,10
+Coahuila de Zaragoza,2024,Imports,32
+Colima,2020,Imports,9
+Colima,2021,Imports,5
+Colima,2022,Imports,7
+Colima,2023,Imports,11
+Colima,2024,Exports,2
+Colima,2024,Imports,8
+Durango,2020,Exports,3
+Durango,2020,Imports,12
+Durango,2021,Exports,3
+Durango,2021,Imports,12
+Durango,2022,Exports,7
+Durango,2022,Imports,12
+Durango,2023,Exports,3
+Durango,2023,Imports,13
+Durango,2024,Exports,4
+Durango,2024,Imports,11
+Estado de México,2020,Exports,40
+Estado de México,2020,Imports,48
+Estado de México,2021,Exports,44
+Estado de México,2021,Imports,52
+Estado de México,2022,Exports,41
+Estado de México,2022,Imports,51
+Estado de México,2023,Exports,39
+Estado de México,2023,Imports,45
+Estado de México,2024,Exports,33
+Estado de México,2024,Imports,44
+Guanajuato,2020,Exports,16
+Guanajuato,2020,Imports,24
+Guanajuato,2021,Exports,19
+Guanajuato,2021,Imports,26
+Guanajuato,2022,Exports,19
+Guanajuato,2022,Imports,29
+Guanajuato,2023,Exports,16
+Guanajuato,2023,Imports,32
+Guanajuato,2024,Exports,15
+Guanajuato,2024,Imports,22
+Guerrero,2020,Imports,10
+Guerrero,2021,Imports,7
+Guerrero,2022,Imports,2
+Guerrero,2023,Imports,7
+Guerrero,2024,Imports,1
+Hidalgo,2020,Exports,3
+Hidalgo,2020,Imports,13
+Hidalgo,2021,Exports,2
+Hidalgo,2021,Imports,11
+Hidalgo,2022,Exports,5
+Hidalgo,2022,Imports,13
+Hidalgo,2023,Exports,4
+Hidalgo,2023,Imports,16
+Hidalgo,2024,Exports,3
+Hidalgo,2024,Imports,17
+Jalisco,2020,Exports,30
+Jalisco,2020,Imports,46
+Jalisco,2021,Exports,37
+Jalisco,2021,Imports,51
+Jalisco,2022,Exports,35
+Jalisco,2022,Imports,51
+Jalisco,2023,Exports,37
+Jalisco,2023,Imports,53
+Jalisco,2024,Exports,36
+Jalisco,2024,Imports,50
+Michoacán de Ocampo,2020,Exports,3
+Michoacán de Ocampo,2020,Imports,5
+Michoacán de Ocampo,2021,Exports,3
+Michoacán de Ocampo,2021,Imports,6
+Michoacán de Ocampo,2022,Exports,2
+Michoacán de Ocampo,2022,Imports,10
+Michoacán de Ocampo,2023,Exports,4
+Michoacán de Ocampo,2023,Imports,10
+Michoacán de Ocampo,2024,Exports,2
+Michoacán de Ocampo,2024,Imports,10
+Morelos,2020,Exports,17
+Morelos,2020,Imports,14
+Morelos,2021,Exports,16
+Morelos,2021,Imports,15
+Morelos,2022,Exports,13
+Morelos,2022,Imports,18
+Morelos,2023,Exports,17
+Morelos,2023,Imports,19
+Morelos,2024,Exports,14
+Morelos,2024,Imports,17
+Nayarit,2020,Exports,3
+Nayarit,2020,Imports,5
+Nayarit,2021,Exports,1
+Nayarit,2021,Imports,5
+Nayarit,2022,Exports,1
+Nayarit,2022,Imports,6
+Nayarit,2023,Exports,2
+Nayarit,2023,Imports,6
+Nayarit,2024,Exports,4
+Nayarit,2024,Imports,3
+Nuevo León,2020,Exports,37
+Nuevo León,2020,Imports,49
+Nuevo León,2021,Exports,36
+Nuevo León,2021,Imports,49
+Nuevo León,2022,Exports,32
+Nuevo León,2022,Imports,47
+Nuevo León,2023,Exports,27
+Nuevo León,2023,Imports,48
+Nuevo León,2024,Exports,30
+Nuevo León,2024,Imports,49
+Oaxaca,2020,Exports,1
+Oaxaca,2020,Imports,12
+Oaxaca,2021,Exports,1
+Oaxaca,2021,Imports,8
+Oaxaca,2022,Exports,4
+Oaxaca,2023,Exports,11
+Oaxaca,2023,Imports,1
+Oaxaca,2024,Exports,11
+Oaxaca,2024,Imports,1
+Puebla,2020,Exports,10
+Puebla,2020,Imports,24
+Puebla,2021,Exports,11
+Puebla,2021,Imports,19
+Puebla,2022,Exports,13
+Puebla,2022,Imports,23
+Puebla,2023,Exports,11
+Puebla,2023,Imports,24
+Puebla,2024,Exports,9
+Puebla,2024,Imports,23
+Querétaro,2020,Exports,14
+Querétaro,2020,Imports,27
+Querétaro,2021,Exports,12
+Querétaro,2021,Imports,31
+Querétaro,2022,Exports,15
+Querétaro,2022,Imports,32
+Querétaro,2023,Exports,12
+Querétaro,2023,Imports,29
+Querétaro,2024,Exports,12
+Querétaro,2024,Imports,34
+Quintana Roo,2020,Imports,15
+Quintana Roo,2021,Exports,3
+Quintana Roo,2021,Imports,17
+Quintana Roo,2022,Exports,2
+Quintana Roo,2022,Imports,19
+Quintana Roo,2023,Exports,2
+Quintana Roo,2023,Imports,15
+Quintana Roo,2024,Imports,17
+San Luis Potosí,2020,Exports,11
+San Luis Potosí,2020,Imports,25
+San Luis Potosí,2021,Exports,13
+San Luis Potosí,2021,Imports,25
+San Luis Potosí,2022,Exports,14
+San Luis Potosí,2022,Imports,29
+San Luis Potosí,2023,Exports,18
+San Luis Potosí,2023,Imports,33
+San Luis Potosí,2024,Exports,14
+San Luis Potosí,2024,Imports,26
+Sinaloa,2020,Exports,13
+Sinaloa,2020,Imports,8
+Sinaloa,2021,Exports,14
+Sinaloa,2021,Imports,13
+Sinaloa,2022,Exports,14
+Sinaloa,2022,Imports,13
+Sinaloa,2023,Exports,9
+Sinaloa,2023,Imports,17
+Sinaloa,2024,Exports,7
+Sinaloa,2024,Imports,12
+Sonora,2020,Exports,12
+Sonora,2020,Imports,39
+Sonora,2021,Exports,17
+Sonora,2021,Imports,40
+Sonora,2022,Exports,17
+Sonora,2022,Imports,42
+Sonora,2023,Exports,16
+Sonora,2023,Imports,45
+Sonora,2024,Exports,15
+Sonora,2024,Imports,47
+Tabasco,2020,Exports,9
+Tabasco,2020,Imports,10
+Tabasco,2021,Exports,14
+Tabasco,2021,Imports,9
+Tabasco,2022,Exports,8
+Tabasco,2022,Imports,10
+Tabasco,2023,Exports,9
+Tabasco,2023,Imports,13
+Tabasco,2024,Exports,10
+Tabasco,2024,Imports,15
+Tamaulipas,2020,Exports,8
+Tamaulipas,2020,Imports,39
+Tamaulipas,2021,Exports,11
+Tamaulipas,2021,Imports,38
+Tamaulipas,2022,Exports,11
+Tamaulipas,2022,Imports,32
+Tamaulipas,2023,Exports,9
+Tamaulipas,2023,Imports,38
+Tamaulipas,2024,Exports,10
+Tamaulipas,2024,Imports,40
+Tlaxcala,2020,Exports,3
+Tlaxcala,2020,Imports,6
+Tlaxcala,2021,Exports,4
+Tlaxcala,2021,Imports,6
+Tlaxcala,2022,Exports,3
+Tlaxcala,2022,Imports,7
+Tlaxcala,2023,Exports,3
+Tlaxcala,2023,Imports,11
+Tlaxcala,2024,Exports,4
+Tlaxcala,2024,Imports,5
+Veracruz de Ignacio de la Llave,2020,Exports,20
+Veracruz de Ignacio de la Llave,2020,Imports,20
+Veracruz de Ignacio de la Llave,2021,Exports,17
+Veracruz de Ignacio de la Llave,2021,Imports,21
+Veracruz de Ignacio de la Llave,2022,Exports,17
+Veracruz de Ignacio de la Llave,2022,Imports,23
+Veracruz de Ignacio de la Llave,2023,Exports,15
+Veracruz de Ignacio de la Llave,2023,Imports,26
+Veracruz de Ignacio de la Llave,2024,Exports,15
+Veracruz de Ignacio de la Llave,2024,Imports,25
+Yucatán,2020,Exports,7
+Yucatán,2020,Imports,14
+Yucatán,2021,Exports,8
+Yucatán,2021,Imports,18
+Yucatán,2022,Exports,9
+Yucatán,2022,Imports,16
+Yucatán,2023,Exports,9
+Yucatán,2023,Imports,21
+Yucatán,2024,Exports,9
+Yucatán,2024,Imports,23
+Zacatecas,2020,Exports,1
+Zacatecas,2020,Imports,11
+Zacatecas,2021,Exports,2
+Zacatecas,2021,Imports,10
+Zacatecas,2022,Exports,1
+Zacatecas,2022,Imports,5
+Zacatecas,2023,Exports,6
+Zacatecas,2023,Imports,7
+Zacatecas,2024,Exports,3
+Zacatecas,2024,Imports,7

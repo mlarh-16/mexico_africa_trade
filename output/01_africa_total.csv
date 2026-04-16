@@ -1,0 +1,305 @@
+State,Year,Flow,Value (USD)
+Aguascalientes,2020,Exports,39721905
+Aguascalientes,2020,Imports,3312715
+Aguascalientes,2021,Exports,52305835
+Aguascalientes,2021,Imports,992323
+Aguascalientes,2022,Exports,34083732
+Aguascalientes,2022,Imports,1588855
+Aguascalientes,2023,Exports,21508408
+Aguascalientes,2023,Imports,2991267
+Aguascalientes,2024,Exports,6176839
+Aguascalientes,2024,Imports,4614429
+Baja California,2020,Exports,52513594
+Baja California,2020,Imports,58457043
+Baja California,2021,Exports,64744444
+Baja California,2021,Imports,98307409
+Baja California,2022,Exports,116163478
+Baja California,2022,Imports,178487609
+Baja California,2023,Exports,62180130
+Baja California,2023,Imports,251760688
+Baja California,2024,Exports,63949945
+Baja California,2024,Imports,232876692
+Baja California Sur,2020,Exports,997920
+Baja California Sur,2020,Imports,590885
+Baja California Sur,2021,Exports,383361
+Baja California Sur,2021,Imports,3083712
+Baja California Sur,2022,Exports,19227699
+Baja California Sur,2022,Imports,4622778
+Baja California Sur,2023,Exports,4698750
+Baja California Sur,2023,Imports,2546529
+Baja California Sur,2024,Exports,4588077
+Baja California Sur,2024,Imports,2206012
+Campeche,2020,Exports,143287
+Campeche,2020,Imports,1747051
+Campeche,2021,Exports,29700
+Campeche,2021,Imports,43637
+Campeche,2022,Exports,11390
+Campeche,2022,Imports,706558
+Campeche,2023,Exports,736440
+Campeche,2023,Imports,1680937
+Campeche,2024,Exports,3675
+Campeche,2024,Imports,39709
+Chiapas,2020,Imports,10602
+Chiapas,2021,Imports,136515
+Chiapas,2022,Imports,2098808
+Chiapas,2023,Exports,300
+Chiapas,2023,Imports,906439
+Chiapas,2024,Imports,485070
+Chihuahua,2020,Exports,34955976
+Chihuahua,2020,Imports,438020358
+Chihuahua,2021,Exports,29199784
+Chihuahua,2021,Imports,214550875
+Chihuahua,2022,Exports,29921201
+Chihuahua,2022,Imports,213973515
+Chihuahua,2023,Exports,37818127
+Chihuahua,2023,Imports,175751242
+Chihuahua,2024,Exports,27666504
+Chihuahua,2024,Imports,153060775
+Ciudad de México,2020,Exports,594592136
+Ciudad de México,2020,Imports,1417326064
+Ciudad de México,2021,Exports,992369206
+Ciudad de México,2021,Imports,1748709670
+Ciudad de México,2022,Exports,1017450308
+Ciudad de México,2022,Imports,1980743416
+Ciudad de México,2023,Exports,859366305
+Ciudad de México,2023,Imports,2368631503
+Ciudad de México,2024,Exports,787343282
+Ciudad de México,2024,Imports,2589588996
+Coahuila de Zaragoza,2020,Exports,18915735
+Coahuila de Zaragoza,2020,Imports,93092640
+Coahuila de Zaragoza,2021,Exports,31127906
+Coahuila de Zaragoza,2021,Imports,138872773
+Coahuila de Zaragoza,2022,Exports,32954595
+Coahuila de Zaragoza,2022,Imports,300285469
+Coahuila de Zaragoza,2023,Exports,25321500
+Coahuila de Zaragoza,2023,Imports,189811343
+Coahuila de Zaragoza,2024,Exports,15493587
+Coahuila de Zaragoza,2024,Imports,176533086
+Colima,2020,Imports,14512115
+Colima,2021,Imports,6827699
+Colima,2022,Imports,28684375
+Colima,2023,Imports,17219963
+Colima,2024,Exports,108473
+Colima,2024,Imports,3781740
+Durango,2020,Exports,5011914
+Durango,2020,Imports,10300726
+Durango,2021,Exports,14562
+Durango,2021,Imports,2930084
+Durango,2022,Exports,1412213
+Durango,2022,Imports,23522553
+Durango,2023,Exports,19196
+Durango,2023,Imports,16720871
+Durango,2024,Exports,1052575
+Durango,2024,Imports,6455822
+Estado de México,2020,Exports,107923866
+Estado de México,2020,Imports,113107693
+Estado de México,2021,Exports,122104600
+Estado de México,2021,Imports,150189109
+Estado de México,2022,Exports,112179156
+Estado de México,2022,Imports,461516550
+Estado de México,2023,Exports,106781797
+Estado de México,2023,Imports,846223293
+Estado de México,2024,Exports,92972619
+Estado de México,2024,Imports,863572802
+Guanajuato,2020,Exports,30023648
+Guanajuato,2020,Imports,153245396
+Guanajuato,2021,Exports,46756474
+Guanajuato,2021,Imports,222473347
+Guanajuato,2022,Exports,55862445
+Guanajuato,2022,Imports,271530915
+Guanajuato,2023,Exports,58735482
+Guanajuato,2023,Imports,292349023
+Guanajuato,2024,Exports,38591684
+Guanajuato,2024,Imports,223539476
+Guerrero,2020,Imports,33528
+Guerrero,2021,Imports,301234
+Guerrero,2022,Imports,39803
+Guerrero,2023,Imports,32309
+Guerrero,2024,Imports,3671
+Hidalgo,2020,Exports,142049
+Hidalgo,2020,Imports,1425112
+Hidalgo,2021,Exports,33206641
+Hidalgo,2021,Imports,2664494
+Hidalgo,2022,Exports,841334
+Hidalgo,2022,Imports,5046781
+Hidalgo,2023,Exports,1145859
+Hidalgo,2023,Imports,4820358
+Hidalgo,2024,Exports,86744
+Hidalgo,2024,Imports,5387637
+Jalisco,2020,Exports,413042496
+Jalisco,2020,Imports,127756761
+Jalisco,2021,Exports,328052900
+Jalisco,2021,Imports,170370782
+Jalisco,2022,Exports,311966674
+Jalisco,2022,Imports,562397449
+Jalisco,2023,Exports,272572412
+Jalisco,2023,Imports,287972702
+Jalisco,2024,Exports,174461297
+Jalisco,2024,Imports,290605521
+Michoacán de Ocampo,2020,Exports,112419
+Michoacán de Ocampo,2020,Imports,105535669
+Michoacán de Ocampo,2021,Exports,684957
+Michoacán de Ocampo,2021,Imports,208420301
+Michoacán de Ocampo,2022,Exports,960359
+Michoacán de Ocampo,2022,Imports,95350409
+Michoacán de Ocampo,2023,Exports,191558
+Michoacán de Ocampo,2023,Imports,295041718
+Michoacán de Ocampo,2024,Exports,106325
+Michoacán de Ocampo,2024,Imports,255623830
+Morelos,2020,Exports,28238388
+Morelos,2020,Imports,929824
+Morelos,2021,Exports,24141547
+Morelos,2021,Imports,35005726
+Morelos,2022,Exports,45437088
+Morelos,2022,Imports,2261794
+Morelos,2023,Exports,49081332
+Morelos,2023,Imports,1409527
+Morelos,2024,Exports,20212065
+Morelos,2024,Imports,9170790
+Nayarit,2020,Exports,1969242
+Nayarit,2020,Imports,6385
+Nayarit,2021,Exports,4370090
+Nayarit,2021,Imports,88691
+Nayarit,2022,Exports,244299
+Nayarit,2022,Imports,219124
+Nayarit,2023,Exports,139631
+Nayarit,2023,Imports,61556
+Nayarit,2024,Exports,2663648
+Nayarit,2024,Imports,17057
+Nuevo León,2020,Exports,153394930
+Nuevo León,2020,Imports,355362383
+Nuevo León,2021,Exports,141872844
+Nuevo León,2021,Imports,432353876
+Nuevo León,2022,Exports,154008024
+Nuevo León,2022,Imports,777466262
+Nuevo León,2023,Exports,173790419
+Nuevo León,2023,Imports,731340497
+Nuevo León,2024,Exports,186045352
+Nuevo León,2024,Imports,675480003
+Oaxaca,2020,Exports,105177
+Oaxaca,2020,Imports,14025189
+Oaxaca,2021,Exports,55887
+Oaxaca,2021,Imports,4463339
+Oaxaca,2022,Exports,293275
+Oaxaca,2023,Exports,1774285
+Oaxaca,2023,Imports,24865
+Oaxaca,2024,Exports,5302081
+Oaxaca,2024,Imports,6956
+Puebla,2020,Exports,8093092
+Puebla,2020,Imports,34746751
+Puebla,2021,Exports,16616146
+Puebla,2021,Imports,44281449
+Puebla,2022,Exports,16132087
+Puebla,2022,Imports,40180907
+Puebla,2023,Exports,16220039
+Puebla,2023,Imports,73310416
+Puebla,2024,Exports,12500710
+Puebla,2024,Imports,217628636
+Querétaro,2020,Exports,34124575
+Querétaro,2020,Imports,42674064
+Querétaro,2021,Exports,48221358
+Querétaro,2021,Imports,41492698
+Querétaro,2022,Exports,24776573
+Querétaro,2022,Imports,161159047
+Querétaro,2023,Exports,37998843
+Querétaro,2023,Imports,99797967
+Querétaro,2024,Exports,55565185
+Querétaro,2024,Imports,106004312
+Quintana Roo,2020,Imports,983208
+Quintana Roo,2021,Exports,49868
+Quintana Roo,2021,Imports,2010439
+Quintana Roo,2022,Exports,13019571
+Quintana Roo,2022,Imports,5855187
+Quintana Roo,2023,Exports,4623
+Quintana Roo,2023,Imports,7437828
+Quintana Roo,2024,Imports,5912255
+San Luis Potosí,2020,Exports,49754485
+San Luis Potosí,2020,Imports,53219302
+San Luis Potosí,2021,Exports,51950564
+San Luis Potosí,2021,Imports,173381109
+San Luis Potosí,2022,Exports,101175166
+San Luis Potosí,2022,Imports,150937096
+San Luis Potosí,2023,Exports,135386862
+San Luis Potosí,2023,Imports,169077960
+San Luis Potosí,2024,Exports,153184233
+San Luis Potosí,2024,Imports,233640587
+Sinaloa,2020,Exports,90388805
+Sinaloa,2020,Imports,5553395
+Sinaloa,2021,Exports,123251851
+Sinaloa,2021,Imports,4491598
+Sinaloa,2022,Exports,174770675
+Sinaloa,2022,Imports,5298155
+Sinaloa,2023,Exports,41118653
+Sinaloa,2023,Imports,26572635
+Sinaloa,2024,Exports,57517230
+Sinaloa,2024,Imports,21920275
+Sonora,2020,Exports,17040167
+Sonora,2020,Imports,149763181
+Sonora,2021,Exports,47305596
+Sonora,2021,Imports,206004481
+Sonora,2022,Exports,135914363
+Sonora,2022,Imports,81224876
+Sonora,2023,Exports,250119960
+Sonora,2023,Imports,138645908
+Sonora,2024,Exports,12622292
+Sonora,2024,Imports,71963810
+Tabasco,2020,Exports,909677
+Tabasco,2020,Imports,1728285
+Tabasco,2021,Exports,2672268
+Tabasco,2021,Imports,2062626
+Tabasco,2022,Exports,2550614
+Tabasco,2022,Imports,2846383
+Tabasco,2023,Exports,2309907
+Tabasco,2023,Imports,2101425
+Tabasco,2024,Exports,2430348
+Tabasco,2024,Imports,1124334
+Tamaulipas,2020,Exports,43779876
+Tamaulipas,2020,Imports,53216495
+Tamaulipas,2021,Exports,64395103
+Tamaulipas,2021,Imports,99818865
+Tamaulipas,2022,Exports,99711617
+Tamaulipas,2022,Imports,137153283
+Tamaulipas,2023,Exports,31174205
+Tamaulipas,2023,Imports,105295515
+Tamaulipas,2024,Exports,59978200
+Tamaulipas,2024,Imports,234530815
+Tlaxcala,2020,Exports,207714
+Tlaxcala,2020,Imports,1911196
+Tlaxcala,2021,Exports,357582
+Tlaxcala,2021,Imports,4085313
+Tlaxcala,2022,Exports,904929
+Tlaxcala,2022,Imports,5096599
+Tlaxcala,2023,Exports,1289246
+Tlaxcala,2023,Imports,6079672
+Tlaxcala,2024,Exports,1289693
+Tlaxcala,2024,Imports,4749905
+Veracruz de Ignacio de la Llave,2020,Exports,98426967
+Veracruz de Ignacio de la Llave,2020,Imports,98270333
+Veracruz de Ignacio de la Llave,2021,Exports,122824314
+Veracruz de Ignacio de la Llave,2021,Imports,140473202
+Veracruz de Ignacio de la Llave,2022,Exports,144346027
+Veracruz de Ignacio de la Llave,2022,Imports,265225382
+Veracruz de Ignacio de la Llave,2023,Exports,299914394
+Veracruz de Ignacio de la Llave,2023,Imports,256224892
+Veracruz de Ignacio de la Llave,2024,Exports,326801753
+Veracruz de Ignacio de la Llave,2024,Imports,254855582
+Yucatán,2020,Exports,4989529
+Yucatán,2020,Imports,1726986
+Yucatán,2021,Exports,4303897
+Yucatán,2021,Imports,1993670
+Yucatán,2022,Exports,4400373
+Yucatán,2022,Imports,1724934
+Yucatán,2023,Exports,1653938
+Yucatán,2023,Imports,2784017
+Yucatán,2024,Exports,1975107
+Yucatán,2024,Imports,7775526
+Zacatecas,2020,Exports,224371
+Zacatecas,2020,Imports,1836898
+Zacatecas,2021,Exports,213750
+Zacatecas,2021,Imports,3242830
+Zacatecas,2022,Exports,249733
+Zacatecas,2022,Imports,2214570
+Zacatecas,2023,Exports,584054
+Zacatecas,2023,Imports,1733078
+Zacatecas,2024,Exports,5027875
+Zacatecas,2024,Imports,219006
